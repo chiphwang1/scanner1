@@ -5,7 +5,7 @@
 ## Product Components
 
 OCI GPU Scanner has 2 main components:
-* **OCI GPU Scanner Control Plane** -Installed on a single OKE cluster to manage and monitor multiple OKE clusters.  
+* **OCI GPU Scanner Control Plane** - Installed on a single OKE cluster, it centrally manages and monitors multiple OKE clusters.  
 * **OCI GPU Data Plane Client Plugin** - Deployed as a Kubernetes DaemonSet on each monitored OKE cluster, running on every GPU compute node.
 
 ### Deploying OCI Scanner to an Existing OKE Cluster
