@@ -4,9 +4,9 @@
 
 ## Product Components
 
-This product has 2 main components:
-* **OCI GPU Scanner Control Plane** (one install per OKE cluster)
-* **OCI GPU Data Plane Plugin** as Kubernetes DaemonSet (runs on each monitored GPU compute OKE node)
+OCI GPU Scanner has 2 main components:
+* **OCI GPU Scanner Control Plane** - A single installation on one OKE cluster that manages and monitors multiple OKE clusters
+* **OCI GPU Data Plane Client Plugin** - Deployed as a Kubernetes DaemonSet on each monitored OKE cluster, running on every GPU compute node
 
 With control plane installation, you also have the option to bring your own Prometheus server and Grafana server instead of using the provided instances.
 
@@ -16,13 +16,13 @@ You can install the OCI GPU Scanner Control Plane using one of the following met
 
 ### Method 1: Install via OKE Console (Recommended)
 
-The OKE Console provides a streamlined installation experience through a guided interface.
+The OKE Console provides a streamlined installation experience through a guided interface to install the Control Plane Management Component.
 
 **Steps:**
 
 1. Navigate to your OKE cluster in the OCI Console
    
-   ![Screenshot Placeholder: OKE cluster list page]
+   ![OKE cluster list page](images/deploy1.png)
 
 2. Select the cluster where you want to install OCI GPU Scanner
 
