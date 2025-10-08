@@ -23,7 +23,7 @@ OCI GPU Scanner has 2 main components:
      <img src="images/orm.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
    </a>
 
-3. If deploying to an existing cluster, clear the "Create new OKE cluster?" option, then select the cluster where you want to deploy OCI GPU Scanner.
+3. If deploying to an existing cluster, clear the "Create new OKE cluster?" option, then select the cluster where you want to deploy OCI GPU Scanner in the dropdown.
 
    <a href="images/unselect.png" target="_blank">
      <img src="images/unselect.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
@@ -50,7 +50,23 @@ OCI GPU Scanner has 2 main components:
    </a>
 
 
-### Deploy the OCI GPU Scanner to a New OKE Cluster
+### Deploy OCI GPU Scanner on a New OKE Cluster
+
+When deploying **OCI GPU Scanner** on a new OKE cluster, the following components are created in your tenancy as part of the installation process:
+
+- **VCN** – Configured with the required networking and security settings for OKE.  
+- **OKE Cluster** – Created with **3 VM.Standard.E3.Flex** worker nodes (10 OCPUs and 100 GB memory each, recommended).  
+- **OCI GPU Scanner Application**, which includes:  
+  - **OCI GPU Scanner Portal** (Control Plane / UI)  
+  - **OCI GPU Scanner Backend API**  
+  - **Prometheus Server** (for metrics collection)  
+  - **Grafana Server** (for dashboards and visualization)  
+  - **PostgreSQL Database** (for internal data management)  
+- **IAM Policies** – Automatically created with the required permissions for OCI GPU Scanner.
+
+For more details about IAM policies, see the [Oracle IAM Policies documentation](https://docs.oracle.com/en-us/iaas/Content/Identity/policieshow/Policy_Basics.htm).
+
+
 **Steps:**
 
 1. In the OCI Console, go to Developer Services > Kubernetes Clusters (OKE) > [Cluster Name] > Cluster Details, then select Deploy OCI GPU Scanner.
@@ -91,13 +107,7 @@ OCI GPU Scanner has 2 main components:
      <img src="images/confirm.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
    </a>
 
-7. Monitor the installation progress
 
-   ![Screenshot Placeholder: Installation progress/status page]
-
-### Method 2: Install via Command Line/Kubernetes Manifests
-
-[Existing installation method - detailed steps to be provided]
 
 ## What You'll Get After Installation
 
