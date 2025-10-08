@@ -1,4 +1,4 @@
-# OCI GPU Scanner Installation Guide
+# Installing OCI GPU Scanner via OKE Console
 
 ❗❗**IMPORTANT:** This guide focuses on installing the **OCI GPU Scanner Control Plane** through the **OKE Console**, which provides a simplified, guided workflow for deploying the control plane. This method is the **recommended approach** for most users, as it automates resource creation and configuration within your OCI Console.
 
