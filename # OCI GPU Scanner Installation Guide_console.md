@@ -8,6 +8,7 @@ OCI GPU Scanner has 2 main components:
 * **OCI GPU Scanner Control Plane** -Installed on a single OKE cluster to manage and monitor multiple OKE clusters.  
 * **OCI GPU Data Plane Client Plugin** - Deployed as a Kubernetes DaemonSet on each monitored OKE cluster, running on every GPU compute node.
 
+### Deploying to an Existing OKE Cluster
 **Steps:**
 
 1. In the OCI Console, go to Developer Services > Kubernetes Clusters (OKE) > [Cluster Name] > Cluster Details, then select Deploy OCI GPU Scanner.
@@ -22,7 +23,7 @@ OCI GPU Scanner has 2 main components:
      <img src="images/orm.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
    </a>
 
-3. If deploying to an existing cluster, clear the Create new OKE cluster? option, then select the cluster where you want to deploy OCI GPU Scanner.
+3. If deploying to an existing cluster, clear the "Create new OKE cluster?" option, then select the cluster where you want to deploy OCI GPU Scanner.
 
    <a href="images/unselect.png" target="_blank">
      <img src="images/unselect.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
@@ -41,6 +42,48 @@ OCI GPU Scanner has 2 main components:
      <img src="images/config_options.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
    </a>
 
+
+5. Review your configuration and confirm the installation and click created
+
+   <a href="images/confirm.png" target="_blank">
+     <img src="images/confirm.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
+
+
+### Deploying to an Existing OKE Cluster
+**Steps:**
+
+1. In the OCI Console, go to Developer Services > Kubernetes Clusters (OKE) > [Cluster Name] > Cluster Details, then select Deploy OCI GPU Scanner.
+
+   <a href="images/deploy1.png" target="_blank">
+     <img src="images/deploy1.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
+
+2. This will redirect to the Oracle Resource Manager (ORM) page. Select "I have reviewed and accept the Oracle Terms of Use" and click Next.
+
+   <a href="images/orm.png" target="_blank">
+     <img src="images/orm.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>   
+
+
+3. Keep the Create new OKE cluster? option checked to create a new OKE cluster for the deployment.
+
+   <a href="images/new_cluster.png" target="_blank">
+     <img src="images/unselect.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
+
+4. **Configure the installation options:**
+
+   - Specify the **namespace** for deploying **OCI GPU Scanner** (default: `lens`).  
+   - Select **Create IAM Policy** if an IAM policy needs to be created.  
+   - Enter a **Grafana Admin Password** (default: `admin123`).  
+   - (Optional) Provide a **Superuser Email**.  
+   - Enter a **Superuser Username** (default: `admin`).  
+   - Click **Next** to continue.
+
+   <a href="images/config_options.png" target="_blank">
+     <img src="images/config_options.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
 
 5. Review your configuration and confirm the installation and click created
 
