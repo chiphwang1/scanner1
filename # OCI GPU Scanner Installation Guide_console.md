@@ -9,6 +9,15 @@ OCI GPU Scanner has 2 main components:
 * **OCI GPU Data Plane Client Plugin** - Deployed as a Kubernetes DaemonSet on each monitored OKE cluster, running on every GPU compute node.
 
 ### Deploying OCI Scanner to an Existing OKE Cluster
+
+When deploying **OCI GPU Scanner** to an existing OKE cluster, the following components are created in your OKE cluster installation process:
+- **OCI GPU Scanner Application**, which includes:  
+  - **OCI GPU Scanner Portal** (Control Plane / UI)  
+  - **OCI GPU Scanner Backend API**  
+  - **Prometheus Server** (for metrics collection)  
+  - **Grafana Server** (for dashboards and visualization)  
+  - **PostgreSQL Database** (for internal data management) 
+
 **Steps:**
 
 1. In the OCI Console, go to Developer Services > Kubernetes Clusters (OKE) > [Cluster Name] > Cluster Details, then select Deploy OCI GPU Scanner.
