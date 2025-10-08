@@ -121,9 +121,12 @@ For more details about IAM policies, see the [Oracle IAM Policies documentation]
 
 ## What You'll Get After Installation
 
-Once the installation steps are complete, you will have access to:
+Once the installation is complete, navigate to Developer Services > Resource Manager > Stacks > [stack name] > Application Information to view the details for accessing the installed OCI GPU Scanner.
 
-1. **OCI GPU Scanner Control Plane** - UI to help manage and monitor GPU nodes or OKE clusters
-2. **OCI GPU Scanner Control Plane REST API Backend** - Manage operations programmatically through REST endpoints
-3. **Dedicated OCI Scanner Prometheus Server** (open-source version) instance & Prometheus push gateway
-4. **Dedicated OCI Scanner Grafana** (open-source version) for advanced monitoring, visualization, and alerting
+
+1. **Portal URL** - URL to access the OCI GPU Scanner Portal
+2. **OCI GPU Scanner API** - API REST endpoints
+
+ <a href="images/stack_info.png" target="_blank">
+     <img src="images/stack_info.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
