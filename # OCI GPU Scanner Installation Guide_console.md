@@ -31,12 +31,12 @@ OCI GPU Scanner has 2 main components:
    - Enter a **Superuser Username** (default: `admin`).  
    - Click **Next** to continue.
 
-   <img src="images/config_options" alt="OKE cluster list page" width="600">
+   <img src="images/config_options.png" alt="OKE cluster list page" width="600">
 
 
 5. Review your configuration and confirm the installation and click created
 
-   <img src="images/confirm" alt="OKE cluster list page" width="600">
+   <img src="images/confirm.png" alt="OKE cluster list page" width="600">
 
 7. Monitor the installation progress
 
