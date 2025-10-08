@@ -12,15 +12,21 @@ OCI GPU Scanner has 2 main components:
 
 1. In the OCI Console, go to Developer Services > Kubernetes Clusters (OKE) > [Cluster Name] > Cluster Details, then select Deploy OCI GPU Scanner.
 
-   <img src="images/deploy1.png" alt="OKE cluster list page" width="600">
+   <a href="images/deploy1.png" target="_blank">
+     <img src="images/deploy1.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
 
 2. This will redirect to the Oracle Resource Manager (ORM) page. Select "I have reviewed and accept the Oracle Terms of Use" and click Next.
 
-   <img src="images/orm.png" alt="OKE cluster list page" width="600">
+   <a href="images/orm.png" target="_blank">
+     <img src="images/orm.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
 
 3. If deploying to an existing cluster, clear the Create new OKE cluster? option, then select the cluster where you want to deploy OCI GPU Scanner.
 
-   <img src="images/unselect.png" alt="OKE cluster list page" width="600">
+   <a href="images/unselect.png" target="_blank">
+     <img src="images/unselect.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
 
 4. **Configure the installation options:**
 
@@ -31,12 +37,16 @@ OCI GPU Scanner has 2 main components:
    - Enter a **Superuser Username** (default: `admin`).  
    - Click **Next** to continue.
 
-   <img src="images/config_options.png" alt="OKE cluster list page" width="600">
+   <a href="images/config_options.png" target="_blank">
+     <img src="images/config_options.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
 
 
 5. Review your configuration and confirm the installation and click created
 
-   <img src="images/confirm.png" alt="OKE cluster list page" width="600">
+   <a href="images/confirm.png" target="_blank">
+     <img src="images/confirm.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
 
 7. Monitor the installation progress
 
