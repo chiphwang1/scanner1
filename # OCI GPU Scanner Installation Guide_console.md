@@ -1,50 +1,42 @@
 # OCI GPU Scanner Installation Guide
 
-❗❗**IMPORTANT:** The instructions below are for installing to an existing OKE cluster. If you'd like to install OCI GPU Scanner as a standalone service, follow the steps here: [Install OCI GPU Scanner to an Existing OKE Cluster](#)
+❗❗**IMPORTANT:** This guide focuses on installing the **OCI GPU Scanner Control Plane** through the **OKE Console**, which provides a simplified, guided workflow for deploying the control plane. This method is the **recommended approach** for most users, as it automates resource creation and configuration within your OCI environment.
 
 ## Product Components
 
 OCI GPU Scanner has 2 main components:
-* **OCI GPU Scanner Control Plane** - A single installation on one OKE cluster that manages and monitors multiple OKE clusters
-* **OCI GPU Data Plane Client Plugin** - Deployed as a Kubernetes DaemonSet on each monitored OKE cluster, running on every GPU compute node
-
-With control plane installation, you also have the option to bring your own Prometheus server and Grafana server instead of using the provided instances.
-
-## Installation Methods
-
-You can install the OCI GPU Scanner Control Plane using one of the following methods:
-
-### Method 1: Install via OKE Console (Recommended)
-
-The OKE Console provides a streamlined installation experience through a guided interface to install the Control Plane Management Component.
+* **OCI GPU Scanner Control Plane** -Installed on a single OKE cluster to manage and monitor multiple OKE clusters.  
+* **OCI GPU Data Plane Client Plugin** - Deployed as a Kubernetes DaemonSet on each monitored OKE cluster, running on every GPU compute node.
 
 **Steps:**
 
-1. Navigate to your OKE cluster in the OCI Console
-   
+1. In the OCI Console, go to Developer Services > Kubernetes Clusters (OKE) > [Cluster Name] > Cluster Details, then select Deploy OCI GPU Scanner.
+
    <img src="images/deploy1.png" alt="OKE cluster list page" width="600">
 
-2. Select the cluster where you want to install OCI GPU Scanner
+2. This will redirect to the Oracle Resource Manager (ORM) page. Select "I have reviewed and accept the Oracle Terms of Use" and click Next.
 
-   ![Screenshot Placeholder: OKE cluster details page]
+   <img src="images/orm.png" alt="OKE cluster list page" width="600">
 
-3. Access the Add-ons or Extensions section
+3. If deploying to an existing cluster, clear the Create new OKE cluster? option, then select the cluster where you want to deploy OCI GPU Scanner.
 
-   ![Screenshot Placeholder: Add-ons/Extensions menu]
+   <img src="images/unselect.png" alt="OKE cluster list page" width="600">
 
-4. Locate OCI GPU Scanner in the available add-ons list and click "Install" or "Enable"
+4. **Configure the installation options:**
 
-   ![Screenshot Placeholder: OCI GPU Scanner add-on tile]
+   - Specify the **namespace** for deploying **OCI GPU Scanner** (default: `lens`).  
+   - Select **Create IAM Policy** if an IAM policy needs to be created.  
+   - Enter a **Grafana Admin Password** (default: `admin123`).  
+   - (Optional) Provide a **Superuser Email**.  
+   - Enter a **Superuser Username** (default: `admin`).  
+   - Click **Next** to continue.
 
-5. Configure the installation options:
-   - Choose whether to use dedicated Prometheus and Grafana instances or bring your own
-   - Configure any additional settings as needed
+   <img src="images/config_options" alt="OKE cluster list page" width="600">
 
-   ![Screenshot Placeholder: Installation configuration page]
 
-6. Review your configuration and confirm the installation
+5. Review your configuration and confirm the installation and click created
 
-   ![Screenshot Placeholder: Installation confirmation page]
+   <img src="images/confirm" alt="OKE cluster list page" width="600">
 
 7. Monitor the installation progress
 
