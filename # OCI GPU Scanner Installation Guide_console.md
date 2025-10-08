@@ -32,7 +32,8 @@ OCI GPU Scanner has 2 main components:
 4. **Configure the installation options:**
 
    - Specify the **namespace** for deploying **OCI GPU Scanner** (default: `lens`).  
-   - Select **Create IAM Policy** if an IAM policy needs to be created.  
+   - Select **Create IAM Policy** if an IAM policy needs to be created.
+   For more details about IAM policies, see the [Oracle IAM Policies documentation](https://docs.oracle.com/en-us/iaas/Content/Identity/policieshow/Policy_Basics.htm).  
    - Enter a **Grafana Admin Password** (default: `admin123`).  
    - (Optional) Provide a **Superuser Email**.  
    - Enter a **Superuser Username** (default: `admin`).  
