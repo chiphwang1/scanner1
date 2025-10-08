@@ -1,6 +1,6 @@
 # OCI GPU Scanner Installation Guide
 
-❗❗**IMPORTANT:** This guide focuses on installing the **OCI GPU Scanner Control Plane** through the **OKE Console**, which provides a simplified, guided workflow for deploying the control plane. This method is the **recommended approach** for most users, as it automates resource creation and configuration within your OCI environment.
+❗❗**IMPORTANT:** This guide focuses on installing the **OCI GPU Scanner Control Plane** through the **OKE Console**, which provides a simplified, guided workflow for deploying the control plane. This method is the **recommended approach** for most users, as it automates resource creation and configuration within your OCI Console.
 
 ## Product Components
 
@@ -8,7 +8,7 @@ OCI GPU Scanner has 2 main components:
 * **OCI GPU Scanner Control Plane** -Installed on a single OKE cluster to manage and monitor multiple OKE clusters.  
 * **OCI GPU Data Plane Client Plugin** - Deployed as a Kubernetes DaemonSet on each monitored OKE cluster, running on every GPU compute node.
 
-### Deploying to an Existing OKE Cluster
+### Deploying OCI Scanner to an Existing OKE Cluster
 **Steps:**
 
 1. In the OCI Console, go to Developer Services > Kubernetes Clusters (OKE) > [Cluster Name] > Cluster Details, then select Deploy OCI GPU Scanner.
@@ -50,7 +50,7 @@ OCI GPU Scanner has 2 main components:
    </a>
 
 
-### Deploying to an Existing OKE Cluster
+### Deploy the OCI GPU Scanner to a New OKE Cluster
 **Steps:**
 
 1. In the OCI Console, go to Developer Services > Kubernetes Clusters (OKE) > [Cluster Name] > Cluster Details, then select Deploy OCI GPU Scanner.
@@ -66,10 +66,10 @@ OCI GPU Scanner has 2 main components:
    </a>   
 
 
-3. Keep the Create new OKE cluster? option checked to create a new OKE cluster for the deployment.
+3.Ensure the Create new OKE cluster? option remains selected to provision a new OKE cluster for this deployment.
 
    <a href="images/new_cluster.png" target="_blank">
-     <img src="images/unselect.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+     <img src="images/new_cluster.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
    </a>
 
 4. **Configure the installation options:**
