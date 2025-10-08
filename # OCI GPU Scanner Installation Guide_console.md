@@ -22,7 +22,7 @@ The OKE Console provides a streamlined installation experience through a guided 
 
 1. Navigate to your OKE cluster in the OCI Console
    
-   ![OKE cluster list page](images/deploy1.png)
+   <img src="images/deploy1.png" alt="OKE cluster list page" width="600">
 
 2. Select the cluster where you want to install OCI GPU Scanner
 
