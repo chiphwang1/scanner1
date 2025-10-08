@@ -6,9 +6,9 @@
 
 OCI GPU Scanner has 2 main components:
 * **OCI GPU Scanner Control Plane** - Installed on a single OKE cluster, it centrally manages and monitors multiple OKE clusters.  
-* **OCI GPU Data Plane Client Plugin** - Deployed as a Kubernetes DaemonSet on each monitored OKE cluster, running on every GPU compute node.
+* **OCI GPU Data Plane Client Plugin** - Dnstalled on each OKE worker node that includes a GPU.
 
-### Deploying OCI Scanner to an Existing OKE Cluster
+### Deploying OCI Scanner Control Plane to an Existing OKE Cluster
 
 When deploying **OCI GPU Scanner** to an existing OKE cluster, the following components are created in your OKE cluster installation process:
 - **OCI GPU Scanner Application**, which includes:  
@@ -60,7 +60,7 @@ When deploying **OCI GPU Scanner** to an existing OKE cluster, the following com
    </a>
 
 
-### Deploy OCI GPU Scanner on a New OKE Cluster
+### Deploy OCI GPU Scanner Control Plane on a New OKE Cluster
 
 When deploying **OCI GPU Scanner** on a new OKE cluster, the following components are created in your tenancy as part of the installation process:
 
@@ -129,4 +129,14 @@ Once the installation is complete, navigate to Developer Services > Resource Man
 
  <a href="images/stack_info.png" target="_blank">
      <img src="images/stack_info.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
+   </a>
+
+   ### Deploy OCI GPU Scanner GPU Data Plane Client Plugin
+
+   The OCI GPU Scanner Data Plane Client Plugin must be installed on each OKE worker node that requires monitoring. Installation is performed using a shell script available from the Control Plane portal.
+
+1. In the OCI GPU Scanner Portal, navigate to OCI GPU Install Script, copy the installation script, then SSH into the worker node and run the script to install the plugin.
+
+   <a href="OCI_GPU_Scanner_portal.png" target="_blank">
+     <img src="images/OCI_GPU_Scanner_portal.png" alt="OKE cluster list page" width="700" style="border: 1px solid #ddd; border-radius: 4px;">
    </a>
